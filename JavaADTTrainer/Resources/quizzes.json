@@ -1,0 +1,98 @@
+[
+  {
+    "id": "q-001",
+    "topicId": "arrays",
+    "prompt": "What is the time complexity of reading arr[5]?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "correctAnswerIndex": 0,
+    "explanation": "Array indexing jumps directly to the memory offset for the requested index."
+  },
+  {
+    "id": "q-002",
+    "topicId": "linked-lists",
+    "prompt": "Why is linked-list access by index O(n)?",
+    "options": ["Nodes must be traversed one at a time", "Values are always sorted", "Nodes are stored contiguously", "The list uses hashing"],
+    "correctAnswerIndex": 0,
+    "explanation": "A linked list does not provide direct index jumps, so traversal is required."
+  },
+  {
+    "id": "q-003",
+    "topicId": "stacks",
+    "prompt": "Which operation removes the top of a stack?",
+    "options": ["offer()", "poll()", "pop()", "containsKey()"],
+    "correctAnswerIndex": 2,
+    "explanation": "pop() removes and returns the most recently pushed stack item."
+  },
+  {
+    "id": "q-004",
+    "topicId": "queues",
+    "prompt": "Which phrase best describes a queue?",
+    "options": ["Last in, first out", "First in, first out", "Sorted by hash code", "Hierarchical parent-child nodes"],
+    "correctAnswerIndex": 1,
+    "explanation": "Queues process the earliest added item first."
+  },
+  {
+    "id": "q-005",
+    "topicId": "hashmaps",
+    "prompt": "What does containsKey(key) check?",
+    "options": ["Whether a value is sorted", "Whether a key exists", "Whether an array has room", "Whether a node has children"],
+    "correctAnswerIndex": 1,
+    "explanation": "containsKey checks key presence without requiring you to inspect the mapped value."
+  },
+  {
+    "id": "q-006",
+    "topicId": "trees",
+    "prompt": "What is a traversal?",
+    "options": ["A method for hashing keys", "A way to visit every node", "A fixed-size memory block", "A queue-only operation"],
+    "correctAnswerIndex": 1,
+    "explanation": "Traversal means visiting nodes in an order such as preorder, inorder, postorder, or level order."
+  },
+  {
+    "id": "q-007",
+    "topicId": "heaps",
+    "prompt": "What does PriorityQueue.poll() return in Java's default min-heap behavior?",
+    "options": ["The largest item", "A random item", "The smallest item", "The newest item"],
+    "correctAnswerIndex": 2,
+    "explanation": "Java PriorityQueue orders natural values as a min-heap unless a custom comparator is supplied."
+  },
+  {
+    "id": "q-008",
+    "topicId": "graphs",
+    "prompt": "What is an adjacency list?",
+    "options": ["A list of array lengths", "A map from each vertex to its neighbors", "A stack of previous calls", "A sorted tree traversal"],
+    "correctAnswerIndex": 1,
+    "explanation": "Adjacency lists store each vertex alongside the vertices connected to it."
+  },
+  {
+    "id": "q-009",
+    "topicId": "oop",
+    "prompt": "Which OOP concept hides internal state behind methods?",
+    "options": ["Encapsulation", "Breadth-first search", "Heap ordering", "Array indexing"],
+    "correctAnswerIndex": 0,
+    "explanation": "Encapsulation controls access to an object's data through a public interface."
+  },
+  {
+    "id": "q-010",
+    "topicId": "oop",
+    "prompt": "What does inheritance allow?",
+    "options": ["A class to reuse and specialize another class", "An array to resize automatically", "A graph to become directed", "A queue to remove newest items first"],
+    "correctAnswerIndex": 0,
+    "explanation": "Inheritance lets a subclass share and override behavior from a superclass."
+  },
+  {
+    "id": "q-011",
+    "topicId": "hashmaps",
+    "prompt": "Which pattern is best for counting word frequency?",
+    "options": ["Map word to count", "Push every word on a stack", "Store words only in a tree node", "Use one fixed integer array for all strings"],
+    "correctAnswerIndex": 0,
+    "explanation": "A map lets each distinct word update its own running count."
+  },
+  {
+    "id": "q-012",
+    "topicId": "graphs",
+    "prompt": "Which algorithm naturally uses a queue?",
+    "options": ["Depth-first recursion only", "Breadth-first search", "Array sort", "HashMap lookup"],
+    "correctAnswerIndex": 1,
+    "explanation": "BFS uses a queue to process vertices level by level."
+  }
+]

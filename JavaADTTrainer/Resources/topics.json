@@ -1,0 +1,173 @@
+[
+  {
+    "id": "arrays",
+    "title": "Arrays",
+    "category": "Arrays",
+    "definition": "An array stores a fixed-size sequence of elements in contiguous memory and supports direct index access.",
+    "commonMethods": [
+      { "name": "arr[index]", "description": "Reads or writes an element at a zero-based index." },
+      { "name": "length", "description": "Returns the fixed number of elements in the array." },
+      { "name": "Arrays.sort(arr)", "description": "Sorts the array in ascending order." }
+    ],
+    "timeComplexity": {
+      "Access": "O(1)",
+      "Search": "O(n)",
+      "Insert/Delete": "O(n)",
+      "Sort": "O(n log n)"
+    },
+    "codeSnippet": "int[] scores = {90, 84, 72};\nfor (int i = 0; i < scores.length; i++) {\n    System.out.println(scores[i]);\n}",
+    "codeExplanation": "Use arrays when size is known and fast indexed access matters."
+  },
+  {
+    "id": "linked-lists",
+    "title": "Linked Lists",
+    "category": "Linked Lists",
+    "definition": "A linked list stores nodes where each node points to the next node, making insertion and deletion efficient when the node is known.",
+    "commonMethods": [
+      { "name": "add(value)", "description": "Appends a value to the list." },
+      { "name": "addFirst(value)", "description": "Adds a value at the front." },
+      { "name": "remove(value)", "description": "Removes the first matching value." }
+    ],
+    "timeComplexity": {
+      "Access": "O(n)",
+      "Search": "O(n)",
+      "Insert at head": "O(1)",
+      "Delete known node": "O(1)"
+    },
+    "codeSnippet": "LinkedList<String> names = new LinkedList<>();\nnames.add(\"Ada\");\nnames.addFirst(\"Grace\");\nSystem.out.println(names.removeLast());",
+    "codeExplanation": "Linked lists trade fast indexing for flexible inserts and removals."
+  },
+  {
+    "id": "stacks",
+    "title": "Stacks",
+    "category": "Stacks",
+    "definition": "A stack is a last-in, first-out collection where the most recently added item is removed first.",
+    "commonMethods": [
+      { "name": "push(value)", "description": "Adds a value to the top." },
+      { "name": "pop()", "description": "Removes and returns the top value." },
+      { "name": "peek()", "description": "Reads the top value without removing it." }
+    ],
+    "timeComplexity": {
+      "Push": "O(1)",
+      "Pop": "O(1)",
+      "Peek": "O(1)",
+      "Search": "O(n)"
+    },
+    "codeSnippet": "Deque<Integer> stack = new ArrayDeque<>();\nstack.push(10);\nstack.push(20);\nSystem.out.println(stack.pop());",
+    "codeExplanation": "Prefer ArrayDeque over the legacy Stack class for stack behavior."
+  },
+  {
+    "id": "queues",
+    "title": "Queues",
+    "category": "Queues",
+    "definition": "A queue is a first-in, first-out collection where the earliest added item is removed first.",
+    "commonMethods": [
+      { "name": "offer(value)", "description": "Adds a value to the back of the queue." },
+      { "name": "poll()", "description": "Removes and returns the front value." },
+      { "name": "peek()", "description": "Reads the front value without removing it." }
+    ],
+    "timeComplexity": {
+      "Offer": "O(1)",
+      "Poll": "O(1)",
+      "Peek": "O(1)",
+      "Search": "O(n)"
+    },
+    "codeSnippet": "Queue<String> queue = new ArrayDeque<>();\nqueue.offer(\"first\");\nqueue.offer(\"second\");\nSystem.out.println(queue.poll());",
+    "codeExplanation": "Queues are ideal for scheduling, breadth-first search, and ordered processing."
+  },
+  {
+    "id": "hashmaps",
+    "title": "HashMaps",
+    "category": "HashMaps",
+    "definition": "A HashMap stores key-value pairs and uses hashing to provide average constant-time lookup.",
+    "commonMethods": [
+      { "name": "put(key, value)", "description": "Adds or replaces a key-value pair." },
+      { "name": "get(key)", "description": "Returns the value for a key or null." },
+      { "name": "containsKey(key)", "description": "Checks whether a key exists." }
+    ],
+    "timeComplexity": {
+      "Put": "O(1) average",
+      "Get": "O(1) average",
+      "Remove": "O(1) average",
+      "Worst case": "O(n)"
+    },
+    "codeSnippet": "Map<String, Integer> counts = new HashMap<>();\ncounts.put(\"apple\", counts.getOrDefault(\"apple\", 0) + 1);\nSystem.out.println(counts.get(\"apple\"));",
+    "codeExplanation": "HashMaps are great for counting, lookup tables, and grouping by key."
+  },
+  {
+    "id": "trees",
+    "title": "Trees",
+    "category": "Trees",
+    "definition": "A tree is a hierarchical structure with nodes connected by parent-child relationships.",
+    "commonMethods": [
+      { "name": "insert(value)", "description": "Adds a node according to the tree rule." },
+      { "name": "contains(value)", "description": "Searches for a value." },
+      { "name": "traverse()", "description": "Visits nodes in a chosen order." }
+    ],
+    "timeComplexity": {
+      "Balanced search": "O(log n)",
+      "Unbalanced search": "O(n)",
+      "Traversal": "O(n)",
+      "Insert": "O(log n) balanced"
+    },
+    "codeSnippet": "class Node {\n    int value;\n    Node left;\n    Node right;\n    Node(int value) { this.value = value; }\n}",
+    "codeExplanation": "Trees model hierarchies and enable efficient search when balanced."
+  },
+  {
+    "id": "heaps",
+    "title": "Heaps",
+    "category": "Heaps",
+    "definition": "A heap is a tree-based structure where the highest or lowest priority item stays at the root.",
+    "commonMethods": [
+      { "name": "offer(value)", "description": "Adds a value while maintaining heap order." },
+      { "name": "poll()", "description": "Removes the root priority value." },
+      { "name": "peek()", "description": "Reads the root priority value." }
+    ],
+    "timeComplexity": {
+      "Offer": "O(log n)",
+      "Poll": "O(log n)",
+      "Peek": "O(1)",
+      "Build heap": "O(n)"
+    },
+    "codeSnippet": "PriorityQueue<Integer> minHeap = new PriorityQueue<>();\nminHeap.offer(5);\nminHeap.offer(2);\nSystem.out.println(minHeap.poll());",
+    "codeExplanation": "Java PriorityQueue implements a min-heap by default."
+  },
+  {
+    "id": "graphs",
+    "title": "Graphs",
+    "category": "Graphs",
+    "definition": "A graph represents relationships between vertices using edges, which may be directed, undirected, weighted, or unweighted.",
+    "commonMethods": [
+      { "name": "addEdge(u, v)", "description": "Connects two vertices." },
+      { "name": "neighbors(v)", "description": "Returns adjacent vertices." },
+      { "name": "bfs(start)", "description": "Visits vertices level by level." }
+    ],
+    "timeComplexity": {
+      "BFS": "O(V + E)",
+      "DFS": "O(V + E)",
+      "Adjacency lookup": "O(degree)",
+      "Matrix edge check": "O(1)"
+    },
+    "codeSnippet": "Map<Integer, List<Integer>> graph = new HashMap<>();\ngraph.computeIfAbsent(1, k -> new ArrayList<>()).add(2);\ngraph.computeIfAbsent(2, k -> new ArrayList<>()).add(1);",
+    "codeExplanation": "Adjacency lists are a common Java representation for sparse graphs."
+  },
+  {
+    "id": "oop",
+    "title": "OOP Concepts",
+    "category": "OOP Concepts",
+    "definition": "Object-oriented programming organizes code around classes, objects, encapsulation, inheritance, polymorphism, and abstraction.",
+    "commonMethods": [
+      { "name": "constructor", "description": "Initializes a new object." },
+      { "name": "getter/setter", "description": "Controls access to fields." },
+      { "name": "override", "description": "Replaces inherited behavior in a subclass." }
+    ],
+    "timeComplexity": {
+      "Method call": "O(1)",
+      "Field access": "O(1)",
+      "Object creation": "O(1) typical",
+      "Dynamic dispatch": "O(1) typical"
+    },
+    "codeSnippet": "class Animal {\n    void speak() { System.out.println(\"sound\"); }\n}\nclass Dog extends Animal {\n    @Override void speak() { System.out.println(\"bark\"); }\n}",
+    "codeExplanation": "OOP helps beginners group state and behavior into reusable types."
+  }
+]
