@@ -1,6 +1,6 @@
 # Installing Java ADT Trainer on Your Personal iPhone
 
-This project is a native SwiftUI iOS app, so the normal way to use it on your own iPhone is to build it with Xcode on a Mac and install it directly to your device.
+This project is a native SwiftUI iOS app, so the normal way to use it on your own iPhone is to build it with Xcode on a Mac and install it directly to your device. In Xcode, the project and scheme are named `JavaADTTrainer`, while the installed app appears on the phone as **Java ADT Trainer**.
 
 ## What You Need
 
